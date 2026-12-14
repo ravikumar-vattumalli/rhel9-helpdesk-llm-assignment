@@ -1,0 +1,12 @@
+{
+  "status": "part_a_evidence_verified",
+  "source_documents": 5,
+  "source_pages": 942,
+  "retained_pages": 929,
+  "retained_words": 233642,
+  "baseline_responses": 3,
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "student_review": "Review AI-assisted observations and explain the work before submission."
+}

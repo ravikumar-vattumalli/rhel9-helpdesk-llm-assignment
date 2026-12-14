@@ -1,0 +1,34 @@
+# Local runtime and caches
+.venv/
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated bundles, scratch work and logs
+*.zip
+tmp/
+part_a_work/
+*.log
+
+# Model weights and training artifacts (keep tokenizer/config files)
+*.safetensors
+*.pt
+*.pth
+pytorch_model*.bin
+adapter_model*.bin
+checkpoints/
+checkpoint-*/
+wandb/
+runs/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json

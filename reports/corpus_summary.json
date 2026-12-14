@@ -1,0 +1,85 @@
+{
+  "status": "corpus_complete",
+  "minimum_document_words": 1000,
+  "near_duplicate_page_jaccard": 0.9,
+  "statistics": [
+    {
+      "stage": "extracted",
+      "documents": 5,
+      "text_files": 5,
+      "pages": 942,
+      "words": 239296
+    },
+    {
+      "stage": "margin_cleanup",
+      "documents": 5,
+      "text_files": 5,
+      "pages": 935,
+      "words": 234062
+    },
+    {
+      "stage": "length_filter",
+      "documents": 5,
+      "text_files": 5,
+      "pages": 935,
+      "words": 234062
+    },
+    {
+      "stage": "language_filter",
+      "documents": 5,
+      "text_files": 5,
+      "pages": 935,
+      "words": 234062
+    },
+    {
+      "stage": "deduplication",
+      "documents": 5,
+      "text_files": 5,
+      "pages": 929,
+      "words": 233642
+    },
+    {
+      "stage": "final_length_check",
+      "documents": 5,
+      "text_files": 5,
+      "pages": 929,
+      "words": 233642
+    }
+  ],
+  "reductions": [
+    {
+      "step": "margin_cleanup",
+      "words_removed": 5234,
+      "pages_removed": 7
+    },
+    {
+      "step": "length_filter",
+      "words_removed": 0,
+      "pages_removed": 0
+    },
+    {
+      "step": "language_filter",
+      "words_removed": 0,
+      "pages_removed": 0
+    },
+    {
+      "step": "deduplication",
+      "words_removed": 420,
+      "pages_removed": 6
+    },
+    {
+      "step": "final_length_check",
+      "words_removed": 0,
+      "pages_removed": 0
+    }
+  ],
+  "largest_word_reduction": {
+    "step": "margin_cleanup",
+    "words_removed": 5234,
+    "pages_removed": 7
+  },
+  "limitations": [
+    "Near-duplicate detection operates at page level; differently paginated repeated sections may remain.",
+    "PDF table and code extraction requires manual spot-checking."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "method": "AI-assisted visual comparison of one seeded random substantive page per document with original PDF rendering; seed 42",
+  "pages_reviewed": [
+    {
+      "document": "logical_volumes",
+      "pdf_page": 39,
+      "finding": "RAID table text retained but flattened; column relationships require checking original table."
+    },
+    {
+      "document": "networking",
+      "pdf_page": 18,
+      "finding": "Commands retained; inline tokens and long command lines split across lines."
+    },
+    {
+      "document": "software",
+      "pdf_page": 28,
+      "finding": "DNF Automatic install and verification commands retained; decorative warning glyph remains."
+    },
+    {
+      "document": "storage",
+      "pdf_page": 80,
+      "finding": "NVMe multipathing explanations and command retained; procedural numbering split onto separate lines."
+    },
+    {
+      "document": "system_settings",
+      "pdf_page": 39,
+      "finding": "Log-filter procedure retained; screenshot is not represented in extracted text."
+    }
+  ],
+  "action": "Retain source PDFs and page provenance; verify table-derived examples against PDF before Part B. No semantic changes made during this review.",
+  "scope_limit": "Five sampled pages; not exhaustive validation."
+}

@@ -1,0 +1,27 @@
+PART A — EXECUTED DELIVERABLES
+
+Open Part_A_IT_Helpdesk_Executed.html to review all saved outputs.
+Editable notebook: Part_A_IT_Helpdesk_Executed.ipynb
+Submission bundle: Part_A_Submission.zip
+Verification: reports/part_a_verification.json
+Team continuation checklist: TEAM_HANDOFF.txt
+
+Part A includes five PDFs (942 pages), five cleaned text files (929 retained pages),
+step-by-step cleaning statistics, architecture, three genuine bfloat16 baseline
+responses, and AI-assisted observations with source references.
+
+The baseline ran locally on the Apple GPU (MPS) in bfloat16. MPS timings must not be mixed with
+CUDA GPU timings for Part C. Use the same model/tokenizer and three prompts in Part B.
+Review the work and revise observations to reflect your own understanding before
+submission, as required by instructions.txt. Parts B and C are not completed here.
+
+REPRODUCING LOCALLY
+1. Install requirements.txt in a Python virtual environment.
+2. Run scripts/download_model.py (downloads the public fixed model revision).
+3. Run scripts/execute_part_a.py (requires a local Jupyter kernel connection).
+4. Review newly generated results before running scripts/finalize_part_a.py.
+   The finalizer uses reports/baseline_review.txt; update it if outputs change.
+
+Part_A_IT_Helpdesk.ipynb is the preparation/Colab notebook.
+Part_A_Starter.zip is the older starter bundle; use Part_A_Submission.zip for
+this executed Part A. Do not rebuild over the executed notebook.

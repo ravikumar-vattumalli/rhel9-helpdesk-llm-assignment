@@ -1,0 +1,13 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "total_parameters": 1543714304,
+  "decoder_layers": 28,
+  "hidden_size": 1536,
+  "vocabulary_size": 151936,
+  "dtype": "torch.bfloat16",
+  "device": "mps",
+  "gpu": "Apple GPU (MPS)",
+  "torch_version": "2.8.0",
+  "transformers_version": "4.57.6"
+}

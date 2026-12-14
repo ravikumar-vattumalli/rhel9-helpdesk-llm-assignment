@@ -1,0 +1,66 @@
+PART A — TEAM HANDOFF
+
+Domain: Enterprise Variant 5, IT Helpdesk & Incident Resolution Bot.
+Scope: RHEL 9 system settings, networking, software, storage and logical volumes.
+
+PART A STATUS
+Completed: five source PDFs (942 pages), page-by-page extraction into five text
+files, cleaning and language checks, before/after statistics, model architecture,
+three saved bfloat16 baseline answers, observations, executed notebook and HTML.
+See reports/part_a_verification.json for the checks.
+
+BEFORE SHARING / SUBMITTING
+1. Open Part_A_IT_Helpdesk_Executed.html and read the cleaning and baseline analysis.
+2. Check that you can explain the 1,000-word length filter, English-language check,
+   deduplication method and the three baseline answers. Revise the written analysis
+   where needed to reflect your own understanding; do not alter measured outputs.
+3. Add your name, student ID and team details to the notebook if your course requires
+   them. Re-export the HTML and rebuild the ZIP after editing. The finalizer resets
+   the introduction and baseline analysis from its script/text source, so edit those
+   sources too if using scripts/finalize_part_a.py to rebuild.
+4. Share Part_A_Submission.zip with the team. The ZIP includes this handoff.
+5. For a Part A-only upload, use the executed notebook, HTML and domain_corpus/ files;
+   include the ZIP if the portal accepts it. Follow the portal's naming/upload rules.
+   The final full assignment still requires Parts B and C and instruction_dataset.jsonl.
+
+FILES FOR THE TEAM
+- domain_corpus/*.txt: cleaned source text for Part B dataset creation.
+- raw_pdfs/: originals for checking tables, commands and page references.
+- reports/source_manifest.csv: sources and file hashes.
+- reports/evaluation_prompts.json: the exact three comparison questions.
+- reports/baseline_outputs.csv: original answers and generation settings.
+- reports/architecture.json and model_integrity.json: model details and revision.
+- reports/no_system_chat_template.jinja and tokenizer/: comparison format/tokenizer.
+- Part_A_IT_Helpdesk_Executed.ipynb / .html: completed Part A with outputs.
+- Part_A_IT_Helpdesk.ipynb: preparation notebook, not the completed submission.
+
+PART B OWNER — NEXT STEPS
+1. Use Qwen/Qwen2.5-1.5B-Instruct and its saved tokenizer. Model revision:
+   989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+   Weights are not bundled; scripts/download_model.py can download them.
+2. Create at least 50 quality instruction/response pairs using only domain_corpus/.
+   Include factual, procedural and comparative questions across all five manuals.
+   Save instruction_dataset.jsonl with instruction and response keys.
+3. Follow instructions.txt: responses must have at least 30 words; manually review
+   10-15 random pairs and flag any instruction template used more than 20% of the time.
+   For LLM generation, retain the exact prompt and include:
+   "Each response must be a concise 1-3 sentence answer in your own words. Do not
+   copy text verbatim." Show five examples and justify dataset size.
+4. Split 80% train / 20% evaluation with a fixed seed and report counts.
+5. Train one required QLoRA adapter configuration and record hyperparameters.
+6. Compare the adapter on the same three saved prompts. Keep the no-system template,
+   greedy decoding and 150-token output budget for a fair comparison with Part A.
+   The baseline has errors and all answers reached the limit; preserve these results
+   instead of replacing them with corrected answers.
+
+PART C OWNER — NEXT STEPS
+Use the assignment brief for decoding experiments, speculative decoding, NF4
+quantization, the ten-prompt benchmark and cost calculations. Run bfloat16 and the
+other configurations on the same compatible CUDA GPU with consistent settings.
+Part A used Apple MPS; its timing numbers are not CUDA benchmarks and should not
+be used with the assignment's T4/A100 hourly rates.
+
+IMPORTANT SCOPE NOTE
+Although Part A's title mentions an instruction dataset, the detailed instructions
+place JSONL creation in Part B1. No training dataset or adapter is claimed complete
+in this handoff. The team must merge its B/C work with Part A for the full submission.

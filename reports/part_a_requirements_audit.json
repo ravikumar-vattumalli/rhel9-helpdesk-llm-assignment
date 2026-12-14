@@ -1,0 +1,65 @@
+{
+  "scope": "Part A requirements audit; Parts B and C remain for the team",
+  "requirements": [
+    {
+      "requirement": "Minimum five domain PDFs and 300 source pages",
+      "result": "PASS",
+      "evidence": "5 PDFs; 942 pages; reports/source_manifest.csv"
+    },
+    {
+      "requirement": "Page-by-page extraction and one cleaned text file per PDF",
+      "result": "PASS",
+      "evidence": "5 domain_corpus/*.txt files with source-page labels"
+    },
+    {
+      "requirement": "Justified length threshold",
+      "result": "PASS",
+      "evidence": "1,000 words; notebook A1 explanation"
+    },
+    {
+      "requirement": "Deduplication method and threshold",
+      "result": "PASS",
+      "evidence": "normalized page hashes and 0.90 Jaccard similarity over five-word shingles"
+    },
+    {
+      "requirement": "English-language filtering",
+      "result": "PASS",
+      "evidence": "seeded langdetect; threshold 0.90; reports/language_checks.csv"
+    },
+    {
+      "requirement": "Statistics before and after each step, largest reduction explained",
+      "result": "PASS",
+      "evidence": "reports/corpus_statistics.csv and notebook observations"
+    },
+    {
+      "requirement": "Bfloat16 model and three prompts without system messages",
+      "result": "PASS",
+      "evidence": "executed model/generation cells; MPS torch.bfloat16; saved no-system template"
+    },
+    {
+      "requirement": "Parameter count, decoder layers, hidden and vocabulary sizes",
+      "result": "PASS",
+      "evidence": "reports/architecture.json and notebook output"
+    },
+    {
+      "requirement": "Saved baseline responses and analysis",
+      "result": "PASS",
+      "evidence": "3 original responses match notebook output; reports/baseline_outputs.csv"
+    },
+    {
+      "requirement": "Executed notebook and HTML",
+      "result": "PASS",
+      "evidence": "all 8 code cells have execution counts; no error outputs; HTML exported"
+    }
+  ],
+  "limitations": [
+    "All baseline responses reach 150 tokens; this is discussed in the analysis.",
+    "MPS timings must not be used as CUDA cost benchmarks.",
+    "Instruction JSONL creation is assigned to Part B1 in the detailed brief."
+  ],
+  "user_actions": [
+    "Read and understand the analysis; revise it to reflect your understanding.",
+    "Add required personal/team details.",
+    "Share the final ZIP and TEAM_HANDOFF.txt; follow course portal instructions for submission."
+  ]
+}

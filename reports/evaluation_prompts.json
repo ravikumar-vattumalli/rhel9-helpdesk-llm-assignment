@@ -1,0 +1,5 @@
+[
+  "On RHEL 9, how do you inspect NetworkManager connection profiles and check the status of network devices using nmcli?",
+  "On RHEL 9, how do you check for available package updates and update a specific package using DNF?",
+  "In RHEL 9 Logical Volume Manager, what is the difference between a physical volume, a volume group, and a logical volume?"
+]

@@ -1,0 +1,7 @@
+stage,documents,text_files,pages,words
+extracted,5,5,942,239296
+margin_cleanup,5,5,935,234062
+length_filter,5,5,935,234062
+language_filter,5,5,935,234062
+deduplication,5,5,929,233642
+final_length_check,5,5,929,233642

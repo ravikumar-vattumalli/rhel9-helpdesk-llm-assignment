@@ -1,0 +1,38 @@
+[
+  {
+    "stage": "deduplication",
+    "document": "networking",
+    "page": 14,
+    "reason": "duplicate of system_settings page 9"
+  },
+  {
+    "stage": "deduplication",
+    "document": "storage",
+    "page": 11,
+    "reason": "duplicate of system_settings page 9"
+  },
+  {
+    "stage": "deduplication",
+    "document": "software",
+    "page": 7,
+    "reason": "duplicate of networking page 13"
+  },
+  {
+    "stage": "deduplication",
+    "document": "software",
+    "page": 8,
+    "reason": "duplicate of system_settings page 9"
+  },
+  {
+    "stage": "deduplication",
+    "document": "logical_volumes",
+    "page": 9,
+    "reason": "duplicate of networking page 13"
+  },
+  {
+    "stage": "deduplication",
+    "document": "logical_volumes",
+    "page": 10,
+    "reason": "duplicate of system_settings page 9"
+  }
+]
