@@ -1,0 +1,16 @@
+{
+  "python": "3.11.11",
+  "torch": "2.5.1+cu124",
+  "transformers": "4.46.3",
+  "peft": "0.13.2",
+  "trl": "0.12.2",
+  "accelerate": "1.2.1",
+  "datasets": "3.2.0",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_total_gb": 79.2,
+  "bf16": true,
+  "seed": 42,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "note": "Part A baseline used transformers 4.57.6 on MPS; Part B uses the versions above on CUDA."
+}

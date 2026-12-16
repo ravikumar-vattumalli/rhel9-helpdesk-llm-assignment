@@ -32,3 +32,5 @@ runs/
 *.key
 credentials.json
 token.json
+.ipynb_checkpoints/
+__pycache__/
