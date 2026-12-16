@@ -1,0 +1,18 @@
+{
+  "pairs": 60,
+  "under_30_words": 0,
+  "min_words": 30,
+  "templates_over_20pct": [],
+  "per_manual": {
+    "logical_volumes": 12,
+    "networking": 12,
+    "software": 12,
+    "storage": 12,
+    "system_settings": 12
+  },
+  "per_type": {
+    "procedural": 25,
+    "factual": 23,
+    "comparative": 12
+  }
+}
