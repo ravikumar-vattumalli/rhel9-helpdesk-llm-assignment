@@ -1,0 +1,41 @@
+prompt_id,prompt,response,generated_tokens,stopped_naturally,model,dtype,max_new_tokens,decoding,seed
+1,"On RHEL 9, how do you inspect NetworkManager connection profiles and check the status of network devices using nmcli?","To view a list of all available network connections on your system, run:
+
+```bash
+nmcli con show
+```
+
+This command will display information about each active or inactive connection. To see detailed information for a specific connection profile, use:
+
+```bash
+nmcli con show <connection-profile-name>
+```
+
+You can also use `nmcli` to set up new connections by specifying the type (e.g., ethernet, wifi), device name, IP address, subnet mask, gateway, DNS server addresses, etc.
+
+For example, to create an Ethernet connection with the following settings:
+- Device: eth0
+- IP Address: 192.168.1.10/24
+- Subnet Mask:",150,False,base + Adapter B,bfloat16,150,greedy,42
+2,"On RHEL 9, how do you check for available package updates and update a specific package using DNF?","To check for available package updates on RHEL 9, use the following command:
+
+```bash
+dnf check-update
+```
+
+This will list all packages that are ready to be updated.
+
+To install a specific package, such as `vim`, use this command:
+
+```bash
+dnf install vim
+```
+
+If you want to upgrade an existing version of `vim` instead of installing it from scratch, use the `-y` flag with the `upgrade` option:
+
+```bash
+dnf upgrade --allowerasing -y vim
+```
+
+The `--allowerasing` flag allows you to proceed even if some files cannot be upgraded.",133,True,base + Adapter B,bfloat16,150,greedy,42
+3,"In RHEL 9 Logical Volume Manager, what is the difference between a physical volume, a volume group, and a logical volume?",A physical volume (PV) is a storage device that contains data. A volume group (VG) is a collection of one or more PVs that are logically grouped together to form a single unit. A logical volume (LV) is a file system mounted on a directory in a Linux environment. The LV can be created from the VG by specifying its size and other parameters.,76,True,base + Adapter B,bfloat16,150,greedy,42
