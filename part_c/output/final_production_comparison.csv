@@ -1,0 +1,4 @@
+Configuration,Target_Model,Draft_Model,Quantization,Compute_Precision,Evaluation_Prompts,Tokens_Per_Prompt,Total_Generated_Tokens,Peak_VRAM_GB,VRAM_Change_vs_FP16_pct,Throughput_tok_per_sec,Throughput_Change_vs_FP16_pct,GPU_Hourly_Rate_INR,Cost_Per_1M_Tokens_INR,Cost_Change_vs_FP16_pct
+FP16 Baseline,Qwen2.5-1.5B-Instruct,None,None,FP16,10,150,1500,2.891,0.0,30.037,0.0,3.5,32.367,0.0
+4-bit NF4,Qwen2.5-1.5B-Instruct,None,4-bit NF4,FP16,10,150,1500,1.094,-62.16,11.571,-61.48,3.5,84.026,159.6
+4-bit NF4 + Speculative Decoding,Qwen2.5-1.5B-Instruct,Qwen2.5-0.5B-Instruct,4-bit NF4,FP16,10,150,1500,2.098,-27.43,10.517,-64.99,3.5,92.439,185.6

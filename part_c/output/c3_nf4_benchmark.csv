@@ -1,0 +1,11 @@
+Run_ID,Prompt_ID,Prompt_Description,Configuration,Model,Quantization,Compute_Precision,Target_Generated_Tokens,Generated_Tokens,Generation_Time_sec,Throughput_tok_per_sec,Peak_VRAM_GB,Reported_Summary_Throughput_tok_per_sec,Reported_Summary_Peak_VRAM_GB,Reported_Cost_per_1M_Tokens_INR
+C3_NF4_1,P1,Prompt 1: VPN Authentication Failure & MFA Reset,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_2,P2,Prompt 2: Exchange Mail Queue Delay & DNS Diagnostics,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_3,P3,Prompt 3: Endpoint EDR Quarantine & Incident Triage,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_4,P4,Prompt 4: Active Directory Account Lockout & Kerberos Ticket Issue,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_5,P5,Prompt 5: Cloud SaaS SSO SAML Certificate Expiration,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_6,P6,Prompt 6: Network Switch VLAN Misconfiguration & DHCP Exhaustion,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_7,P7,Prompt 7: Database Connection Pool Timeout & Slow Query Alert,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_8,P8,Prompt 8: Corporate Wi-Fi 802.1X RADIUS Authentication Failure,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_9,P9,Prompt 9: Windows Server Patch Reboot Loop & Safe Mode Recovery,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
+C3_NF4_10,P10,Prompt 10: Phishing Email Header Analysis & IOC Containment,4-bit NF4,Qwen2.5-1.5B-Instruct,4-bit NF4,FP16,150,150,,,,11.571,1.094,84.026
